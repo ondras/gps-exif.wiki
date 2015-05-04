@@ -1,4 +1,4 @@
-These files are located in the `scripts/` subdirectory. They require the `exiftool` external program. You will need to pass a proper pathspec (`.`) as an argument.
+These files are located in the `scripts/` subdirectory. They require the `exiftool` external program. You will need to pass a proper pathspec (i.e. `.` or `*.jpg`) as an argument.
 
   * [overview.sh](https://github.com/ondras/gps-exif/blob/gh-pages/scripts/overview.sh) prints an overview table showing all relevant geodata.
   * [img2gpx.sh](https://github.com/ondras/gps-exif/blob/gh-pages/scripts/img2gpx.sh) creates a *fake* GPX log file, using already geotagged photo files as individual track points.
