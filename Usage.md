@@ -16,7 +16,7 @@ There are three main ways of geotagging a photo:
   1. Click the **S** button to set a position from another photo (click some other photo afterwards)
   1. Click the **S** button to set a position from a map (click the map photo afterwards)
 
-The **E** button can be used to generate individual exiftool commandline. You can The Reload (↻) button re-reads current EXIF metadata.
+The **E** button can be used to generate an individual exiftool commandline. You can The Reload (↻) button re-reads current EXIF metadata.
 
 ## Others
 
